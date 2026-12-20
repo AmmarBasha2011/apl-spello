@@ -1,0 +1,20 @@
+{
+  "name": "spello",
+  "package": "spello",
+  "version": "1.0.0",
+  "title": "مكتبة spello للغة APL",
+  "description": "مكتبة spello للغة APL. كلمات عربية للغة APL تلف حزمة spello.",
+  "entry": "spello_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "spello"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "spello"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-spello"
+}
